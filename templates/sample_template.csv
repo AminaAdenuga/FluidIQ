@@ -1,0 +1,2 @@
+﻿sample_id,sample_name,fluid_category,sample_source,collection_location,collection_date,collection_time,analysis_date,description,analyst_id,comments
+SAMPLE-001,Example cooling tower basin,Cooling Water,Cooling tower basin,Unit A,2026-01-15,08:45,2026-01-15,Example row - replace with your own data,AN01,

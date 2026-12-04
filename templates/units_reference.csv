@@ -1,0 +1,9 @@
+﻿parameter,standard_unit,accepted_units
+pH,pH units,pH units
+Density,kg/m³,"kg/m³, g/cm³, g/mL, lb/gal"
+Viscosity,mPa·s,"mPa·s, cP, Pa·s"
+Conductivity,µS/cm,"µS/cm, mS/cm, S/m"
+Turbidity,NTU,NTU
+Chloride,mg/L,"mg/L, g/L"
+Temperature,°C,"°C, °F, K"
+Total Dissolved Solids,mg/L,"mg/L, g/L"

@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# FluidIQ local database (contains your records - never commit)
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/*.db-journal
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Streamlit secrets (none are used, but never commit them)
+.streamlit/secrets.toml

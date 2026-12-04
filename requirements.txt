@@ -1,0 +1,7 @@
+# FluidIQ runtime and test dependencies (tested on Python 3.14, Windows 11)
+streamlit>=1.68
+pandas>=3.0
+numpy>=2.0
+plotly>=6.0
+reportlab>=4.2
+pytest>=8.0
